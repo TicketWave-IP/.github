@@ -11,4 +11,4 @@
 
 Public: the API specification, [openapi-spec](https://github.com/TicketWave-IP/openapi-spec), and quickstart examples, [sdk-examples](https://github.com/TicketWave-IP/sdk-examples).
 
-Operated by **TicketWave HQ Ltd**, registered in England and Wales, [no. 17143167](https://find-and-update.company-information.service.gov.uk/company/17143167). The company: [ticketwavehq.com](https://ticketwavehq.com) · [@TicketWaveHQ](https://github.com/TicketWaveHQ).
+Operated by **TicketWave HQ Ltd**, registered in England and Wales, [no. 17143167](https://find-and-update.company-information.service.gov.uk/company/17143167). The company: [dacros.com/about](https://dacros.com/about) · [@TicketWaveHQ](https://github.com/TicketWaveHQ).
